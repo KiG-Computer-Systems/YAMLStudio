@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.spec
+
+# Installer logs
+*.log
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# PyInstaller output
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test / coverage reports
+.coverage
+htmlcov/
+.cache/
+.pytest_cache/
+
+# Backup files
+*.bak
+*.tmp
